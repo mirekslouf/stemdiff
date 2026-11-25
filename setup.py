@@ -32,6 +32,16 @@ setuptools.setup(
     package_dir={"":"src"},
     packages=setuptools.find_packages(where="src"),
     python_requires=">=3.6",
-    install_requires=
-        ["numpy", "matplotlib", "scipy", "pandas", "scikit-image"], 
+    install_requires=[
+        "numpy",
+        "scipy",
+        "pandas",
+        "matplotlib",     # provides mpl_toolkits
+        "scikit-image",   # skimage
+        "pillow",         # PIL
+        "opencv-python",  # cv2
+        "tqdm",
+        "ediff",
+        "idiff",
+    ],
     include_package_data=True)
