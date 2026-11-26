@@ -34,14 +34,14 @@ setuptools.setup(
     python_requires=">=3.6",
     install_requires=[
         "numpy",
-        "scipy",
-        "pandas",
-        "matplotlib",     # provides mpl_toolkits
-        "scikit-image",   # skimage
-        "pillow",         # PIL
-        "opencv-python",  # cv2
-        "tqdm",
-        "ediff",
-        "idiff",
+        "scipy",         # io.py
+        "pandas",        # dbase.py
+        "matplotlib",    # io.py, and provides mpl_toolkits
+        "scikit-image",  # dbase.py, io.py, sum.py
+        "pillow",        # detectors.py, io.py
+        "opencv-python", # io.py: cv2.resize
+        "tqdm",          # sum.py, summ.py
+        "ediff",         # sum.py
+        "idiff",         # sum.py, summ.py
     ],
     include_package_data=True)
