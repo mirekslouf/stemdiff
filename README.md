@@ -3,7 +3,7 @@ STEMDIFF :: 4D-STEM dataset to 2D-diffractogram
 
 * The **STEMDIFF package** converts... <br>
   ... a 4D-STEM dataset from a SEM microscope (huge and complex) <br>
-  ... to a 2D-powder diffraction pattern (simple and easy to work with).
+  ... to a 2D-powder diffraction pattern (simple and easy to process).
 * If you use EDIFF in your research, **please cite** our recent paper:
 	- *Microscopy and Microanalysis* 31, 2025, ozaf045. <br>
 	  [https://doi.org/10.1093/mam/ozaf045](https://doi.org/10.1093/mam/ozaf045)
@@ -16,12 +16,12 @@ Principle
 
 Installation
 ------------
-* Requirement: Python with sci-modules = numpy, matplotlib, scipy, pandas
-* `pip install scikit-image` = 3rd party package for advanced image processing 
-* `pip install tqdm` = to show progress meter during long summations
-* `pip install idiff` = to improve diffractograms (remove noise, background ...)
-* `pip install stemdiff` = STEMDIFF package itself (uses all packages above)
-
+* Installation of `stemdiff` is simple:
+	- `pip install stemdiff`
+* Additional packages (auto-installed with stemdiff if not present):
+	- Standard sci-libraries: `numpy`, `matplotlib`, `scipy`, `pandas`
+	- Additional libs for images: `scikit-image`, `pillow`, `opencv-python`
+	- Additional libs for calculations: `tqdm`, `ediff`, `idiff`
 
 Quick start
 -----------
@@ -73,4 +73,4 @@ Acknowledgement
 ---------------
 
 The development was co-funded by TACR, program NCK,
-project [TN02000020](https://www.isibrno.cz/en/centre-advanced-electron-and-photonic-optics).
+project [TN02000020](https://starfos.tacr.cz/en/projekty/TN02000020).
