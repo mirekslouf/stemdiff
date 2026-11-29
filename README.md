@@ -16,7 +16,7 @@ Principle
 
 Installation
 ------------
-* Installation of `stemdiff` is simple:
+* Installation of stemdiff:
 	- `pip install stemdiff`
 * Additional packages (auto-installed with stemdiff if not present):
 	- Standard sci-libraries: `numpy`, `matplotlib`, `scipy`, `pandas`
